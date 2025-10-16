@@ -1,0 +1,14 @@
+{% extends "workshops/base.html" %}
+{% block title %}Inscripción — {{ workshop.title }}{% endblock %}
+
+{% block content %}
+<h2>Inscribirse en "{{ workshop.title }}"</h2>
+<p>Confirma tus datos para reservar tu cupo.</p>
+
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button class="btn btn-success">Confirmar inscripción</button>
+  <a href="{{ workshop.get_absolute_url }}" class="btn btn-secondary">Volver</a>
+</form>
+{% endblock %}

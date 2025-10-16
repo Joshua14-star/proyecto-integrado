@@ -1,0 +1,10 @@
+{% extends "workshops/base.html" %}
+{% block title %}Inscripción registrada{% endblock %}
+
+{% block content %}
+<div class="alert alert-success">
+  <h4>Inscripción registrada</h4>
+  <p>Gracias por inscribirte. Recibirás más información por correo o WhatsApp cuando la inscripción esté confirmada.</p>
+</div>
+<a href="{% url 'workshops:index' %}" class="btn btn-primary">Volver al catálogo</a>
+{% endblock %}
